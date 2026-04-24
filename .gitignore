@@ -1,0 +1,21 @@
+# PHP configuration and secrets
+secrets.php
+config.php
+notification_log.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# PHPMailer (if you want people to install it via composer, but it seems to be included in the repo)
+# If it's included, keep it. If you want to keep it clean, you could exclude it and provide instructions.
+# For now, I'll keep it unless it's too large.
+
+# Backup files
+*.bak
+*.sql
+!database_schema.sql
